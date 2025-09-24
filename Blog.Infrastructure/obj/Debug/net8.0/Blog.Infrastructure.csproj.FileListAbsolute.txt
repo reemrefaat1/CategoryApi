@@ -1,0 +1,17 @@
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Infrastructure.deps.json
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Infrastructure.runtimeconfig.json
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Infrastructure.dll
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Infrastructure.pdb
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.csproj.AssemblyReference.cache
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.AssemblyInfoInputs.cache
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.AssemblyInfo.cs
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.csproj.CoreCompileInputs.cache
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.dll
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\refint\Blog.Infrastructure.dll
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.pdb
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Infrastructure.genruntimeconfig.cache
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\ref\Blog.Infrastructure.dll
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Core.dll
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\bin\Debug\net8.0\Blog.Core.pdb
+D:\dowcloads..D\.Net\S7\Blog.Infrastructure\obj\Debug\net8.0\Blog.Inf.4FB8A09A.Up2Date
